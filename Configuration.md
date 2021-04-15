@@ -13,4 +13,8 @@ where
 -   **`source`**_(string)_ the URL of the source datastore
 -   **`destination`**_(string)_ the URL of the destination datastore
 -   **`syncInterval`**_(string)_ the interval between two synchronization cycles (e.g. 1h10m10s). Valid time units are"ns", "us" (or "µs"), "ms", "s", "m", "h". If the value is set to "0", then the synchronization will subscribe to the source and constantly update the destination. 
+-  **`tls`** is the TLS configuration specific to this client to interact with HDS instances. 
+    -   **`ca`** is the CA certificates to be passed to the client
+    -   **`key`** is the client certificate key
+    -   **`cert`** is the client certificate
 
